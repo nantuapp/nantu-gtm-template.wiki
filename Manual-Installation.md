@@ -57,9 +57,12 @@ Follow these simple steps to successfully install the Nantu AB Test template:
 
 1. After clicking \"New,\" a new panel will appear. In this panel, you'll see various options.
 2. Click on the vertical ellipsis (three dots) icon to reveal a dropdown menu.
-3. From the dropdown menu, select \"Import.\"
 
 ![Install Step 4](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install04.webp)
+
+3. From the dropdown menu, select \"Import.\"
+
+![Install Step 5](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install05.webp)
 
 ### Step 5: Save the Template
 
@@ -67,8 +70,7 @@ Follow these simple steps to successfully install the Nantu AB Test template:
 2. Upload the Nantu AB Test template file that you obtained from your trusted source.
 3. After uploading the file, click on the \"Save\" button. This will initiate the template import process.
 
-![Install Step 5](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install05.webp)
-
+![Install Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install06.webp)
 
 ### Step 6: Review and Customize
 
@@ -76,14 +78,10 @@ Follow these simple steps to successfully install the Nantu AB Test template:
 2. You will be directed to the template configuration screen. Review the template details and settings.
 3. Customize the template according to your specific needs. Ensure that you provide accurate and relevant information for your A/B test.
 
-![Install Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install06.webp)
-
 ### Step 7: Save and Publish
 
 1. Once you have reviewed and customized the template settings, click on the \"Save\" button to save your changes.
 2. After saving, you can proceed to publish the template by clicking on the \"Publish\" button located in the upper right corner of the screen.
-
-![Install Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install07.webp)
 
 ### Step 8: Highlight and Implement
 
