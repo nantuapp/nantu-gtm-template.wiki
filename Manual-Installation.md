@@ -72,21 +72,13 @@ Follow these simple steps to successfully install the Nantu AB Test template:
 
 ![Install Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install06.webp)
 
-### Step 6: Review and Customize
+### Step 6: Review
 
 1. The template will be imported into your Google Tag Manager workspace.
 2. You will be directed to the template configuration screen. Review the template details and settings.
-3. Customize the template according to your specific needs. Ensure that you provide accurate and relevant information for your A/B test.
+3. Close the configuration screen
 
-### Step 7: Save and Publish
-
-1. Once you have reviewed and customized the template settings, click on the \"Save\" button to save your changes.
-2. After saving, you can proceed to publish the template by clicking on the \"Publish\" button located in the upper right corner of the screen.
-
-### Step 8: Highlight and Implement
-
-1. To ensure your template is ready for use, click on the \"Highlight\" button located near the template's name.
-2. This will mark the template as an important element in your workspace and make it easier to identify and locate.
+![Install Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install07.webp)
 
 Congratulations! You have successfully installed the Nantu AB Test template in Google Tag Manager. You can now leverage this template to create effective A/B tests and gain valuable insights into your website's performance.
 
