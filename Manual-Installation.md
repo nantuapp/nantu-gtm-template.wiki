@@ -38,6 +38,8 @@ Follow these simple steps to successfully install the Nantu AB Test template:
 
 1. Open your web browser and navigate to [Google Tag Manager](https://tagmanager.google.com/).
 
+![Install Step 1](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install01.webp)
+
 ### Step 2: Access Templates
 
 1. Once you're logged in to Google Tag Manager, you'll find yourself in the GTM workspace.
