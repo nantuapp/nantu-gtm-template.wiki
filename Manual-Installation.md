@@ -76,7 +76,7 @@ Follow these simple steps to successfully install the Nantu AB Test template:
 ### Step 5: Save the Template
 
 1. A dialog box will appear, allowing you to upload a template file.
-2. Upload the Nantu AB Test template file that you obtained from your trusted source.
+2. Upload the Nantu AB Test ***template.tpl*** file that you obtained from your trusted source.
 3. After uploading the file, click on the \"Save\" button. This will initiate the template import process.
 
 ![Install Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/install06.webp)
