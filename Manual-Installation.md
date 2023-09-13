@@ -13,13 +13,22 @@ Before you begin the installation process, you need to download the Nantu AB Tes
 ### Step 2: Access the Repository Code
 
 1. On the Nantu GitHub repository page, you'll find the repository's main interface displaying various tabs such as \"Code,\" \"Issues,\" \"Pull requests,\" and more.
+
+![Download Step 1](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/download01.webp)
+
 2. Click on the \"Code\" tab to proceed.
 
 ### Step 3: Download the ZIP File
 
 1. Once you're in the \"Code\" section, locate the green \"Code\" button on the right-hand side of the page.
 2. Click on the \"Code\" button to reveal a dropdown menu.
+
+![Download Step 2](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/download02.webp)
+
 3. From the dropdown menu, select \"Download ZIP.\"
+
+![Download Step 3](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/download03.webp)
+
 4. This will initiate the download of a ZIP file containing the Nantu AB Test template.
 
 ### Step 4: Decompress the ZIP File
