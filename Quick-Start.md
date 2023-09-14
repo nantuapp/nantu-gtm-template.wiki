@@ -1,51 +1,78 @@
-# Nantu GTM Template - A/B Test Quick Start Guide
+# Nantu A/B Test Quick Start Guide
 
-Welcome to Nantu GTM Template's Quick Start Guide for launching your first A/B Test. Follow these step-by-step instructions to set up and launch your A/B test using Nantu GTM Template.
+Follow these step-by-step instructions to set up and launch your A/B test using Nantu GTM Template.
 
 ## Prerequisites
 
-Before you begin, make sure you have installed the Nantu GTM Template. If you haven't installed it yet, please follow the installation instructions [here](#install-nantu-gtm-template).
-
-### Install Nantu GTM Template
-
-1. Download the Nantu GTM Template package.
-2. Follow the installation instructions provided in the package.
+Before you begin, make sure you have installed the Nantu GTM Template. If you haven't installed it yet, please follow the installation instructions [here](https://github.com/nantuapp/nantu-gtm-template/wiki/Manual-Installation).
 
 ## Step 1: Setup Nantu Tag
 
 1. Go to **Google Tag Manager**.
 
+![Getting Started Step 1](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started01.webp)
+
 2. Click on **Add a new tag**.
+
+![Getting Started Step 2](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started02.webp)
 
 3. Name the Tag "**Nantu AB Test 1**".
 
+![Getting Started Step 4](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started04.webp)
+
 4. Edit the Tag Configuration.
+
+![Getting Started Step 5](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started05.webp)
 
 5. Select "**Nantu A/B Test**" from the list in the **Custom** section.
 
+![Getting Started Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started06.webp)
+
 6. Enter "**My First Test**" in the "Experiment Name" field.
+
+![Getting Started Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started07.webp)
 
 7. Enter "**1**" in the "Test Index" field.
 
+![Getting Started Step 8](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started08.webp)
+
 8. Type your domain name in the "Domain" field.
+
+![Getting Started Step 9](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started09.webp)
 
 9. Click "**Add New Variation**" button.
 
+![Getting Started Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started010.webp)
+
 10. Enter "**control**" in the ID field, "**Control**" in the Name field, and "**50**" in the Weight field. Finish by clicking the "**Add**" button.
+
+![Getting Started Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started011.webp)
 
 11. Add another Variation.
 
+![Getting Started Step 13](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started013.webp)
+
 12. Enter "**variation1**" in the ID field, "**Variation 1**" in the Name field, and "**50**" in the Weight field. Add the new variation.
+
+![Getting Started Step 15](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started015.webp)
 
 13. Click on **Triggering**.
 
+![Getting Started Step 17](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started017.webp)
+
 14. Select "**All Pages**" from the trigger list.
 
+![Getting Started Step 18](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started018.webp)
+
 15. Save the trigger.
+
+![Getting Started Step 19](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started019.webp)
 
 ## Step 2: Setup Variation Tag
 
 1. Add a new Tag.
+
+![Variation Step 2](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation02.webp)
 
 2. Name it "**AB Test Variation 1**".
 
