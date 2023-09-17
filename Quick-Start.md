@@ -101,17 +101,31 @@ p {
 
 6. Edit the Triggering.
 
+![Variation Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation11.webp)
+
 7. Name the trigger "**nantu_1_execute_variation1**".
+
+![Variation Step 17](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation17.webp)
 
 8. Edit the Trigger Configuration.
 
+![Variation Step 20](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation20.webp)
+
 9. Select "**Custom Event**" from the list.
+
+![Variation Step 21](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation21.webp)
 
 10. Enter "**nantu_1_execute_variation1**" in the event name.
 
+![Variation Step 23](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation23.webp)
+
 11. Save the Trigger.
 
+![Variation Step 24](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation24.webp)
+
 12. Click the **Preview** button.
+
+![Variation Step 25](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation25.webp)
 
 13. Enter the URL of your site and add the query variable "**nantu_mode=qa&nantu_variations=1:v1**".
 
