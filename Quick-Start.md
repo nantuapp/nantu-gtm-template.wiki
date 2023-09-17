@@ -76,11 +76,28 @@ Before you begin, make sure you have installed the Nantu GTM Template. If you ha
 
 2. Name it "**AB Test Variation 1**".
 
+![Variation Step 3](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation03.webp)
+
 3. Edit Tag Configuration.
+
+![Variation Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation06.webp)
 
 4. Select "**Custom HTML**" from the tag types list.
 
-5. Enter the code in the HTML field.
+![Variation Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation07.webp)
+
+5. Enter the following code in the HTML field. It will change the color of all paragraphs.
+
+````
+<style>
+p {
+    color: #909 !important;
+}
+</style>
+````
+
+![Variation Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation10.webp)
+
 
 6. Edit the Triggering.
 
