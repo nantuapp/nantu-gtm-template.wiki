@@ -129,7 +129,13 @@ p {
 
 13. Enter the URL of your site and add the query variable "**nantu_mode=qa&nantu_variations=1:v1**".
 
-14. See the changes applied to your site.
+![Preview Step 01](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/preview01.webp)
+
+14. Click Connect button
+
+![Preview Step 02](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/preview02.webp)
+
+15. See the changes applied to your site.
 
 ## Step 3: Setup Tracking
 
