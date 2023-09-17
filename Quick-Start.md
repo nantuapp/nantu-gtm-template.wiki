@@ -137,20 +137,34 @@ p {
 
 15. See the changes applied to your site.
 
+![Preview Step 03](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/preview_site.png)
+
 ## Step 3: Setup Tracking
 
 Ensure you collect the data of each variation in your Analytics software. If you use Google Analytics, you can follow the provided guide.
 
 ## Step 4: Publish the Changes
 
-1. Edit the tag "**Nantu AB Test 1**".
+1. Edit the tag "**AB Test 1**".
+
+![Variation Step 28](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation28.webp)
 
 2. Uncheck the "**QA Only**" option.
+
+![Unclick QA](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/unclick_qa_only.webp)
 
 3. Save the tag.
 
 4. Click the **Submit** Button.
 
+![Publish Step 02](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish02.webp)
+
 5. Enter "**Launch Nantu Test 1**" in the "Version Name" and click **Publish**.
+
+![Publish Step 05](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish05.webp)
+
+![Publish Step 06](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish06.webp)
+
+![Publish Step 07](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish07.webp)
 
 Congratulations! Your first A/B test is now live, and you can start collecting data. Remember to analyze the results and make data-driven decisions based on the outcomes of your test.
