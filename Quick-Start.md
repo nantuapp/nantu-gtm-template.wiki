@@ -42,31 +42,31 @@ Before you begin, make sure you have installed the Nantu GTM Template. If you ha
 
 9. Click "**Add New Variation**" button.
 
-![Getting Started Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started010.webp)
+![Getting Started Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started10.webp)
 
 10. Enter "**control**" in the ID field, "**Control**" in the Name field, and "**50**" in the Weight field. Finish by clicking the "**Add**" button.
 
-![Getting Started Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started011.webp)
+![Getting Started Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started11.webp)
 
 11. Add another Variation.
 
-![Getting Started Step 13](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started013.webp)
+![Getting Started Step 13](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started13.webp)
 
 12. Enter "**variation1**" in the ID field, "**Variation 1**" in the Name field, and "**50**" in the Weight field. Add the new variation.
 
-![Getting Started Step 15](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started015.webp)
+![Getting Started Step 15](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started15.webp)
 
 13. Click on **Triggering**.
 
-![Getting Started Step 17](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started017.webp)
+![Getting Started Step 17](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started17.webp)
 
 14. Select "**All Pages**" from the trigger list.
 
-![Getting Started Step 18](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started018.webp)
+![Getting Started Step 18](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started18.webp)
 
 15. Save the trigger.
 
-![Getting Started Step 19](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started019.webp)
+![Getting Started Step 19](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started19.webp)
 
 ## Step 2: Setup Variation Tag
 
