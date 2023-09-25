@@ -1,6 +1,8 @@
 # Nantu A/B Test Quick Start Guide
 
-Follow these step-by-step instructions to set up and launch your A/B test using Nantu GTM Template.
+Nantu A/B Test GTM Template is a free and open-source solution for A/B testing that prioritizes modularity, precise user targeting, and advanced variation management. It utilizes Google Tag Manager, making it a cost-effective, fast, and reliable tool. If you want to learn more about its features, please visit [this page](https://github.com/nantuapp/nantu-gtm-template). 
+
+Follow these step-by-step instructions to set up and launch your first A/B test using Nantu GTM Template.
 
 ## Prerequisites
 
