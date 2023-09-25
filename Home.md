@@ -1,32 +1,170 @@
-## Nantu AB Test GTM Template
+# Nantu A/B Test Quick Start Guide
 
-### Overview
+Follow these step-by-step instructions to set up and launch your A/B test using Nantu GTM Template.
 
-The Nantu AB Test GTM Template offers a comprehensive solution for A/B testing that prioritizes modularity, open-source principles, precise user targeting, and advanced variation management. This documentation provides a guide to understanding and implementing the features of the template effectively.
+## Prerequisites
 
-### Key Features
+Before you begin, make sure you have installed the Nantu GTM Template. If you haven't installed it yet, please follow the installation instructions [here](https://github.com/nantuapp/nantu-gtm-template/wiki/Manual-Installation).
 
-#### 1. Modularity
+## Step 1: Setup Nantu Tag
 
-Nantu is built on a modular architecture, allowing users to selectively integrate specific components based on their testing requirements. This modular approach ensures that resources are used efficiently and that the testing setup is aligned with the user's experimentation goals.
+1. Go to **Google Tag Manager**.
 
-#### 2. Open Source Foundation
+![Getting Started Step 1](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started01.webp)
 
-Nantu is an open-source template, providing unrestricted access to its source code. Users can explore, modify, and enhance the template to suit their specific testing needs. This open-source philosophy fosters transparency, collaboration, and community-driven improvements.
+2. Click on **Add a new tag**.
 
-#### 3. Unlimited Variations
+![Getting Started Step 2](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started02.webp)
 
-With Nantu, users can create an unlimited number of variations for their A/B tests. This enables comprehensive experimentation across various parameters, such as layouts, content, and designs, all within a single testing environment.
+3. Name the Tag "**Nantu AB Test 1**".
 
-#### 4. Precise User Targeting
+![Getting Started Step 4](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started04.webp)
 
-The template seamlessly integrates with Google Analytics, enabling precise targeting of new users based on the date of their first visit. This feature ensures that tests are presented exclusively to users who meet the specified criteria, enhancing the relevance and impact of experiments.
+4. Edit the Tag Configuration.
 
-#### 5. Private QA Testing
+![Getting Started Step 5](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started05.webp)
 
-Nantu allows users to publish tests that are visible only to them, facilitating robust quality assurance (QA) before a wider release. This capability ensures that tests are thoroughly reviewed and refined, resulting in a seamless user experience.
+5. Select "**Nantu A/B Test**" from the list in the **Custom** section.
 
-#### 6. LocalStorage Implementation
+![Getting Started Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started06.webp)
 
-To address potential browser cookie limitations, Nantu employs localStorage to store user variations. This approach ensures that the user's selected variation remains unaffected, even in scenarios where browser cookies might be blocked. This results in consistent and reliable testing outcomes.
+6. Enter "**My First Test**" in the "Experiment Name" field.
 
+![Getting Started Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started07.webp)
+
+7. Enter "**1**" in the "Test Index" field.
+
+![Getting Started Step 8](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started08.webp)
+
+8. Type your domain name in the "Domain" field.
+
+![Getting Started Step 9](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started09.webp)
+
+9. Click "**Add New Variation**" button.
+
+![Getting Started Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started10.webp)
+
+10. Enter "**control**" in the ID field, "**Control**" in the Name field, and "**50**" in the Weight field. Finish by clicking the "**Add**" button.
+
+![Getting Started Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started11.webp)
+
+11. Add another Variation.
+
+![Getting Started Step 13](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started13.webp)
+
+12. Enter "**variation1**" in the ID field, "**Variation 1**" in the Name field, and "**50**" in the Weight field. Add the new variation.
+
+![Getting Started Step 15](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started15.webp)
+
+13. Click on **Triggering**.
+
+![Getting Started Step 17](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started17.webp)
+
+14. Select "**All Pages**" from the trigger list.
+
+![Getting Started Step 18](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started18.webp)
+
+15. Save the trigger.
+
+![Getting Started Step 19](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/started19.webp)
+
+## Step 2: Setup Variation Tag
+
+1. Add a new Tag.
+
+![Variation Step 2](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation02.webp)
+
+2. Name it "**AB Test Variation 1**".
+
+![Variation Step 3](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation03.webp)
+
+3. Edit Tag Configuration.
+
+![Variation Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation06.webp)
+
+4. Select "**Custom HTML**" from the tag types list.
+
+![Variation Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation07.webp)
+
+5. Enter the following code in the HTML field. It will change the color of all paragraphs.
+
+````
+<style>
+p {
+    color: #909 !important;
+}
+</style>
+````
+
+![Variation Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation10.webp)
+
+
+6. Edit the Triggering.
+
+![Variation Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation11.webp)
+
+7. Name the trigger "**nantu_1_execute_variation1**".
+
+![Variation Step 17](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation17.webp)
+
+8. Edit the Trigger Configuration.
+
+![Variation Step 20](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation20.webp)
+
+9. Select "**Custom Event**" from the list.
+
+![Variation Step 21](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation21.webp)
+
+10. Enter "**nantu_1_execute_variation1**" in the event name.
+
+![Variation Step 23](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation23.webp)
+
+11. Save the Trigger.
+
+![Variation Step 24](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation24.webp)
+
+12. Click the **Preview** button.
+
+![Variation Step 25](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation25.webp)
+
+13. Enter the URL of your site and add the query variable "**nantu_mode=qa&nantu_variations=1:v1**".
+
+![Preview Step 01](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/preview01.webp)
+
+14. Click Connect button
+
+![Preview Step 02](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/preview02.webp)
+
+15. See the changes applied to your site.
+
+![Preview Step 03](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/preview_site.png)
+
+## Step 3: Setup Tracking
+
+Ensure you collect the data of each variation in your Analytics software. If you use Google Analytics, you can follow the provided guide.
+
+## Step 4: Publish the Changes
+
+1. Edit the tag "**AB Test 1**".
+
+![Variation Step 28](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/variation28.webp)
+
+2. Uncheck the "**QA Only**" option.
+
+![Unclick QA](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/unclick_qa_only.webp)
+
+3. Save the tag.
+
+4. Click the **Submit** Button.
+
+![Publish Step 02](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish02.webp)
+
+5. Enter "**Launch Nantu Test 1**" in the "Version Name" and click **Publish**.
+
+![Publish Step 05](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish05.webp)
+
+![Publish Step 06](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish06.webp)
+
+![Publish Step 07](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/publish07.webp)
+
+Congratulations! Your first A/B test is now live, and you can start collecting data. Remember to analyze the results and make data-driven decisions based on the outcomes of your test.
