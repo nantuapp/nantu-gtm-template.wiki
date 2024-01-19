@@ -64,29 +64,29 @@ Follow these simple steps to successfully import the Nantu AB Test Full Suite:
 
 1. Click on the \"Admin\" Button
 
-![Install Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import06_go_to_admin.webp)
+![Install Step 6](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import06_go_to_admin.webp)
 
 2. From the list, select \"Import Container\"
 
-![Install Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import07_import_container.webp)
+![Install Step 7](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import07_import_container.webp)
 
 3. Click the \"Merge\" radio button
 
-![Install Step 8](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import08_merge.webp)
+![Install Step 8](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import08_merge.webp)
 
 4. Select \"Existing\" Workspace
 
-![Install Step 9](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import09_existing_workspace.webp)
+![Install Step 9](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import09_existing_workspace.webp)
 
 5. Click \"Choose container file\"
 
-![Install Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import10_choose_container.webp)
+![Install Step 10](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import10_choose_container.webp)
 
 6. Select \"Nantu Installation\" Workspace
 
-![Install Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import11_select_nantu_installation.webp)
+![Install Step 11](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import11_select_nantu_installation.webp)
 
 7. Check the details and make sure **no Tags, Triggers, Variables or Templates will be deleted**, then click \"Confirm\"
 
-![Install Step 12](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/manual_installation/import12_confirm.webp)
+![Install Step 12](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/suite_install/import12_confirm.webp)
 
