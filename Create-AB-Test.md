@@ -23,6 +23,55 @@
 ![Click on Create](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_folder05_click_on_create.webp)
 
 
+## Create Variation Tag
+
+1. Open the dropdown menu of the Test Folder to add a New Tag
+
+![Click on Add New Tag](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag01_click_on_add_new_tag.webp)
+
+2. Enter Nantu Test followed by a number and Variations Code, then Add the Tag Configuration by clicking the pen icon
+
+![Edit Tag Configuration](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag02_edit_tag_configuration.webp)
+
+3. Select Custom HTML Tag
+
+![Click on Custom HTML Tag](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag03_click_on_custom_h_t_m_l_tag.webp)
+
+4. Visit the URL https://github.com/nantuapp/nantu-gtm-tag-development/blob/main/src/test_template/test.html in a new tab and Click the Raw Button
+
+![Click on Raw](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag04_click_on_raw.webp)
+
+5. Use a text editor to search all occurrences of nantu_x and replace them with nantu_1, then  copy all text
+
+![Search and Replace](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag05_search_and_replace.webp)
+
+6. Paste the test HTML Code inside the HTML Field
+
+![Paste Code](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag06_paste_code.webp)
+
+7. Enter the code that modifies only if nantu_1_selected_variation is "variation1". The code should be inside the comments showing where to add it
+
+![Enter change code](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag07_enter_change_code.webp)
+
+8. Enter the CSS code inside the <style> tags
+
+![Enter CSS](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag08_enter_c_s_s.webp)
+
+9. Select Triggering
+
+![Select Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag09_select_trigger.webp)
+
+10. Select nantu_1_execute trigger from the list
+
+![Click variation execute](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag10_click_variation_execute.webp)
+
+11. Save the Tag
+
+![Click on Save](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_variation_tag11_click_on_save.webp)
+
+
+
+
 ## Preview Test
 
 1. Click the preview button
