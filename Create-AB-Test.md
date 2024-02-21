@@ -99,6 +99,74 @@
 ![Save Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger08_save_trigger.webp)
 
 
+## Create Test Tag
+
+1. Open Dropdown of the Test Folder to create a new tag
+
+![Add New Tag](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag01_add_new_tag.webp)
+
+2. Enter a name that starts with the prefix "Nantu AB Test" the test index and followed by a descriptive name
+
+![Enter Name](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag02_enter_name.webp)
+
+3. Edit the tag configuration
+
+![Edit Tag Configuration](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag03_edit_tag_configuration.webp)
+
+4. Select "Nantu A/B Test" from the tag type list
+
+![Select Nantu AB Test](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag04_select_nantu_a_b_test.webp)
+
+5. Enter a Descriptive name for the Experiment Name
+
+![Enter Experiment Name](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag05_enter_experiment_name.webp)
+
+6. Each Test needs an unique Index number. Enter it in the "Test Index" field
+
+![Enter Test Index](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag06_enter_test_index.webp)
+
+7. Enable the test window by clicking the checkbox and entering the dates of the first visit for the users you want to admit. It checks Google Analytics cookie to find the user's first date
+
+![Enable Test Window](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag07_enable_test_window.webp)
+
+8. Enter the domain where the test should run
+
+![Enter Domain](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag08_enter_domain.webp)
+
+9. Click "Add New Variation" button to enter a new variation
+
+![Add New Variation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag09_add_new_variation.webp)
+
+10. Add a control variation with the ID control, Name control and Weight of 50
+
+![Add Control](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag10_add_control.webp)
+
+11. Add the first variation with the ID variation1, Name "Variation 1" and Weight of 50
+
+![Add First Variation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag11_add_first_variation.webp)
+
+12. Edit Tag Trigger
+
+![Edit Tag Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag12_edit_tag_trigger.webp)
+
+13. Select the test trigger we created before
+
+![Select Test Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag13_select_test_trigger.webp)
+
+14. Add an exception
+
+![Add Exception](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag14_add_exception.webp)
+
+15. Select "Nantu Mode OFF" from the list of triggers
+
+![Add Nantu Mode OFF Exception](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag15_add_nantu_mode_o_f_f_exception.webp)
+
+16. Save the test tag
+
+![Save Test Tag](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_tag16_save_test_tag.webp)
+
+
+
 ## Create Variations Trigger
 
 1. Open Dropdown of the Test Folder to create a new trigger
