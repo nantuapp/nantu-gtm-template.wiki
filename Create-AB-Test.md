@@ -64,6 +64,40 @@
 
 ![Save Variable](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable10_save_variable.webp)
 
+## Create Test Trigger
+
+1. Open Dropdown of the Test Folder to create a new trigger
+
+![Add New Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger01_add_new_trigger.webp)
+
+2. Enter the trigger name with the prefix "Nantu AB Test" followed by the index number and a descriptive name
+
+![Name Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger02_name_trigger.webp)
+
+3. Edit the Trigger Configuration
+
+![Edit configuration](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger03_edit_configuration.webp)
+
+4. Select "DOM Ready" from the trigger types list
+
+![DOM Ready Event](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger04_d_o_m_ready_event.webp)
+
+5. Add additional conditions by selecting "Some DOM Ready Events"
+
+![Some DOM Ready Events](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger05_some_d_o_m_ready_events.webp)
+
+6. Add the condition "Correct Environment equals yes"
+
+![Correct Environment](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger06_correct_environment.webp)
+
+7. Add another condition that uses the variable previously created, it should equal yes
+
+![Add Test Variable Condition](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger07_add_test_variable_condition.webp)
+
+8. Save The test trigger
+
+![Save Trigger](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_trigger08_save_trigger.webp)
+
 
 ## Create Variations Trigger
 
