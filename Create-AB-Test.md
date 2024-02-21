@@ -23,6 +23,45 @@
 ![Click on Create](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_folder05_click_on_create.webp)
 
 
+## Create Variations Trigger
+
+1. Open Dropdown of the Test Folder to create a new trigger
+
+![Add New Trigger](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger01_add_new_trigger.webp)
+
+2. Enter the name of the trigger using the prefix nantu_ followed by the test index and the suffix execute. Example: nantu_1_execute
+
+![Name Trigger](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger02_name_trigger.webp)
+
+3. Edit the trigger configuration
+
+![Edit Trigger](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger03_edit_trigger.webp)
+
+4. Select Custom Event from the Trigger Type List
+
+![Select Custom Event](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger04_select_custom_event.webp)
+
+5. The event name should match the Tag name but it starts with a ^
+
+![Enter Event Name](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger05_enter_event_name.webp)
+
+6. Enable regex matching by clicking Use regex matching checkbox
+
+![Enable Regex](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger06_enable_regex.webp)
+
+7. Select some custom events
+
+![Select Some Custom Events](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger07_select_some_custom_events.webp)
+
+8. Add the condition "Correct environment equals yes"
+
+![Environment Condition](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger08_environment_condition.webp)
+
+9. Click Save button to save the trigger
+
+![Save Condition](https://raw.githubusercontent.com/wiki/github_user/nantuapp/nantu-gtm-template/create_variations_trigger09_save_condition.webp)
+
+
 ## Create Variation Tag
 
 1. Open the dropdown menu of the Test Folder to add a New Tag
