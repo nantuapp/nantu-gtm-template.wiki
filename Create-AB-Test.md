@@ -22,6 +22,48 @@
 
 ![Click on Create](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_test_folder05_click_on_create.webp)
 
+## Create Nantu Target Variable
+
+1. Open Dropdown of the Test Folder to create a new variable
+
+![Add New Variable](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable01_add_new_variable.webp)
+
+2. Use a Name that starts with the prefix "Nantu AB Test" followed by the test index and the suffix " - Run Test"
+
+![Name The Variable](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable02_name_the_variable.webp)
+
+3. Click the icon to edit the variable configuration
+
+![Configure the Variable](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable03_configure_the_variable.webp)
+
+4. Select "Nantu Target Selector" from the Variable Type list
+
+![Select Nantu Target Selector](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable04_select_nantu_target_selector.webp)
+
+5. Enable the Device Types you want to target by clicking the checkboxes
+
+![Enable Device Types](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable05_enable_device_types.webp)
+
+6. If you want to run the test on some specific URLs it is easier to set them here since you don't need to use regular expressions. To do so, click the "Run on specific urls" checkbox
+
+![Run on Specific URLs](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable06_run_on_specific_u_r_ls.webp)
+
+7. Add a New URL by clicking "Add Row" button
+
+![Add URL Row](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable07_add_u_r_l_row.webp)
+
+8. Select the conditions for each URL
+
+![Enter URL condition](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable08_enter_u_r_l_condition.webp)
+
+9. Add the new condition
+
+![Save URL Condition](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable09_save_u_r_l_condition.webp)
+
+10. Save Variable
+
+![Save Variable](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/create_test/create_nantu_target_variable10_save_variable.webp)
+
 
 ## Create Variations Trigger
 
