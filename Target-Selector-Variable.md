@@ -1,117 +1,96 @@
-## Nantu Target Selector Variable
+## Nantu Target Selector Variable Documentation
 
-### QA Mode
-
-This helps to prevent accidental launch of a test for live visitors. Only visitors who use the "nantu_mode=qa" query variable can see the tag triggered by this variable
+### Quality Assurance (QA) Mode
+QA Mode facilitates safe testing by preventing unintentional live launches. Only visitors utilizing the query variable "nantu_mode=qa" can activate the tag associated with this variable.
 
 ![QA Mode](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable01_q_a_mode.webp)
 
-### Enable for Desktop
+### Desktop Activation
+This feature allows the tag's activation specifically on desktop browsers.
 
-This will enable the tag for Desktop browsers
+![Desktop Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable02_enable_for_desktop.webp)
 
-![Enable for Desktop](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable02_enable_for_desktop.webp)
+### Specific Browser Activation
+This parameter allows the tag to run on a particular browser type. Desktop browser options comprise Chrome, Safari, Edge, Firefox, and Opera. Whereas, Safari, Chrome Android, and Firefox serve as the available browsers for tablets and mobiles.
 
-### Enable Browser type
+![Specific Browser Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable03_enable_browser_type.webp)
 
-Run the tag for a specific browser type, Desktop browser types are: Chrome, Safari, Edge, Firefox and Opera.
-For tablet and mobile the available browsers are Safari, Chrome Android, Chrome Android and Firefox
+### Minimum Browser Version Requirement
+Specify the least browser version needed for the test to run.
 
-![Enable Browser type](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable03_enable_browser_type.webp)
+![Minimum Browser Version Requirement](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable04_browser_minimum_version.webp)
 
-### Browser Minimum Version
+### Tablet Activation 
+This option allows for the tag's deployment specifically within tablet browsers.
 
-Select the minimum version where the test will run
+![Tablet Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable05_enable_for_tablet.webp)
 
-![Browser Minimum Version](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable04_browser_minimum_version.webp)
+### Mobile Activation
+Use this feature to specifically activate the tag on mobile browsers.
 
-### Enable for Tablet
+![Mobile Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable06_enable_for_mobile.webp)
 
-Run the tag in tablet browsers
+### Defining Visitor Sources
+Establish varying visitor sources for targeted deployment.
 
-![Enable for Tablet](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable05_enable_for_tablet.webp)
+![Defining Visitor Sources](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable07_visitor_sources.webp)
 
-### Enable for Mobile
+### Activation for All User Sources
+Deploy the tag universally, regardless of user source.
 
-Run the tag on mobile browsers
+![All User Sources Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable08_target_users_from_all_sources.webp)
 
-![Enable for Mobile](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable06_enable_for_mobile.webp)
+### Activation for Organic Traffic
+Target users who originate from search engines via organic searches.
 
-### Visitor Sources
+![Organic Traffic Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable09_target_organic_visitors.webp)
 
-Setup the different sources for targeting
+### Activation for Paid Traffic
+Target users who are directed from search engines due to paid searches.
 
-![Visitor Sources](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable07_visitor_sources.webp)
+![Paid Traffic Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable10_target_paid_visitors.webp)
 
-### Target Users From All Sources
+### Activation for Direct Traffic
+Target users who directly input the site's URL.
 
-Run the tag for all Users, no matter the source
+![Direct Traffic Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable11_target_direct_visitors.webp)
 
-![Target Users From All Sources](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable08_target_users_from_all_sources.webp)
+### Activation for Email Traffic
+Identify and target users who engage with email-embedded links.
 
-### Target Organic Visitors
+![Email Traffic Activation](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable12_target_email_visitors.webp)
 
-Users who came from search engines using organic search
+### URL Configuration
+Specify the URLs where the tag execution should occur.
 
-![Target Organic Visitors](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable09_target_organic_visitors.webp)
+![URL Configuration](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable13_u_r_ls.webp)
 
-### Target Paid Visitors
+### Adding URLs to the List
+When managing specific URLs, one-by-one addition is necessary.
 
-Users who came from search engines using paid search
+![Adding URLs](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable14_add_u_r_ls_to_the_list.webp)
 
-![Target Paid Visitors](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable10_target_paid_visitors.webp)
+### URL Section Filter
+Filter type of URL by choosing either Page URL or Page Path, which excludes the hostname.
 
-### Target Direct Visitors
-
-Users who type the URL of the site
-
-![Target Direct Visitors](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable11_target_direct_visitors.webp)
-
-### Target Email Visitors
-
-Users who clicked links in emails
-
-![Target Email Visitors](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable12_target_email_visitors.webp)
-
-### URLs
-
-Setup the URLs where the tag will run
-
-![URLs](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable13_u_r_ls.webp)
-
-### Add URLs to the List
-
-When running on specific URLs they need to be added one by one
-
-![Add URLs to the List](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable14_add_u_r_ls_to_the_list.webp)
-
-### URL Section
-
-Select the type of filter for the URL. It can be Page URL or Page Path to exclude the hostname
-
-![URL Section](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable15_u_r_l_section.webp)
+![URL Section Filter](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable15_u_r_l_section.webp)
 
 ### Condition Type
-
-The filter can have the conditions Equals, Contains, Starts With, Ends With
+Condition type for the filter can be Equals, Contains, Starts With, or Ends With.
 
 ![Condition Type](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable16_condition_type.webp)
 
-### URL
+### URL Match Criteria
+Incorporates the actual URL for matching, as per the selected URL Section and Condition Type.
 
-Contains the actual URL that will match according to the URL Section and Condition Type
+![URL Match Criteria](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable17_u_r_l.webp)
 
-![URL](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable17_u_r_l.webp)
+### Page Elements Analysis
+Certain page types can be accurately recognized by investigating the presence of specific page elements.
 
-### Page Elements
+![Page Elements Analysis](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable18_page_elements.webp)
 
-Some page types are easier to identify by checking if and element is present on the page
+### Selection of CSS Element Selector
+Select the CSS Selector to identify an element whose presence on the page triggers a tag.
 
-![Page Elements](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable18_page_elements.webp)
-
-### CSS Selector of element
-
-CSS Selector of the element that needs to be present in the page to trigger a tag
-
-![CSS Selector of element](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable19_c_s_s_selector_of_element.webp)
-
+![CSS Selector selection](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/target_selector/nantu_target_selector_variable19_c_s_s_selector_of_element.webp)
