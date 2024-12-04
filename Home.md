@@ -4,9 +4,42 @@ Nantu A/B Test GTM Template is a free and open-source solution for A/B testing t
 
 Follow these step-by-step instructions to set up and launch your first A/B test using Nantu GTM Template.
 
-## Prerequisites
+## Installation
 
-Before you begin, make sure you have installed the Nantu GTM Template. If you haven't installed it yet, please follow the installation instructions [here](https://github.com/nantuapp/nantu-gtm-template/wiki/Manual-Installation).
+1. Open Google Tag Manager in your browser
+
+![Go to Google Tag Manager](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu01_go_to_google_tag_manager.webp)
+
+2. Click on Templates Link in the sidebar
+
+![Click on Templates](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu02_click_on_templates.webp)
+
+3. Click Search Gallery Button below the Preview button
+
+![Click on Search Gallery](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu03_click_on_search_gallery.webp)
+
+4. Search The Gallery for the Nantu Template
+
+![Click on Search Icon](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu04_click_on_search_icon.webp)
+
+5. Enter Nantu in the Search Field
+
+![Type Nantu](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu05_type_nantu.webp)
+
+6. Select Nantu Template from the list of results
+
+![Click on Nantu A/B Test](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu06_click_on_nantu_a_b_test.webp)
+
+7. Add it to your workspace
+
+![Click on Add to workspace](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu07_click_on_add_to_workspace.webp)
+
+8. Review the Permissions and confirm
+
+![Click on Add on the popup](https://raw.githubusercontent.com/wiki/nantuapp/nantu-gtm-template/images/getting_started/install_nantu08_click_on_add_on_the_popup.webp)
+
+
+If you want to install it manually, please follow the installation instructions [here](https://github.com/nantuapp/nantu-gtm-template/wiki/Manual-Installation).
 
 ## Step 1: Setup Nantu Tag
 
